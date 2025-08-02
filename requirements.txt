@@ -1,0 +1,10 @@
+pandas
+spacy
+matplotlib
+seaborn
+plotly
+fastapi
+uvicorn
+pydantic
+scikit-learn
+python-multipart
